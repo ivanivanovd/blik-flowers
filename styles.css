@@ -38,10 +38,10 @@ footer{background:var(--paper)}
 
 /* A planted arrangement made from the original photographic flower cutouts. */
 .hero-visual.flowerbed{height:790px;min-height:0;margin-top:0;align-items:stretch;overflow:hidden;isolation:isolate}
-.flowerbed>img{position:absolute;bottom:-48px;width:auto;height:82%;max-height:none;object-fit:contain;filter:none;transform:none;pointer-events:none}
-.flowerbed .bed-poppies{height:83%;left:-24%;z-index:2}
-.flowerbed .bed-white{height:79%;left:10%;z-index:1}
-.flowerbed .bed-lilac{height:82%;left:37%;z-index:3}
-.flowerbed .bed-pink{height:83%;left:69%;z-index:4}
-@media(max-width:850px){.hero-visual.flowerbed{height:600px;margin-top:0}.flowerbed>img{bottom:-40px}.flowerbed .bed-poppies{left:-13%}.flowerbed .bed-white{left:15%}.flowerbed .bed-lilac{left:43%}.flowerbed .bed-pink{left:72%}}
-@media(max-width:600px){.hero-visual.flowerbed{height:450px;margin-top:0}.flowerbed>img{bottom:-20px;height:85%}.flowerbed .bed-poppies{height:85%;left:-18%}.flowerbed .bed-white{height:81%;left:11%}.flowerbed .bed-lilac{height:84%;left:40%}.flowerbed .bed-pink{height:85%;left:68%}}
+.flowerbed>img{position:absolute;bottom:-48px;width:auto;height:92%;max-height:none;object-fit:contain;filter:none;transform:none;pointer-events:none}
+.flowerbed .bed-poppies{height:93%;left:0;z-index:2}
+.flowerbed .bed-white{height:88%;left:20%;z-index:1}
+.flowerbed .bed-lilac{height:91%;left:45%;z-index:3}
+.flowerbed .bed-pink{height:93%;left:72%;z-index:4}
+@media(max-width:850px){.hero-visual.flowerbed{height:600px;margin-top:0}.flowerbed>img{bottom:-40px}.flowerbed .bed-poppies{left:0}.flowerbed .bed-white{left:19%}.flowerbed .bed-lilac{left:44%}.flowerbed .bed-pink{left:70%}}
+@media(max-width:600px){.hero-visual.flowerbed{height:450px;margin-top:0}.flowerbed>img{bottom:-20px}.flowerbed .bed-poppies{height:91%;left:-2%}.flowerbed .bed-white{height:87%;left:20%}.flowerbed .bed-lilac{height:90%;left:45%}.flowerbed .bed-pink{height:91%;left:70%}}
