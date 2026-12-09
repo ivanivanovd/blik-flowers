@@ -12,3 +12,14 @@
 
 .topbar{display:grid;grid-template-columns:1fr auto 1fr}.topbar nav{grid-column:2}.hero:after{display:none}.hero-visual:after{display:none}.gallery:before{display:none}.process-image:after{display:none}
 @media(max-width:850px){.topbar{display:flex}.gallery-footer{justify-content:flex-end}}
+
+/* A shared warm edge lets the pastel sections flow into one another. */
+.demo-strip{background:#f5d6e5}
+.topbar{border-bottom:0}
+.hero{background:linear-gradient(to bottom,var(--paper) 0%,rgba(248,243,232,0) 20%,rgba(248,243,232,0) 74%,var(--paper) 100%),linear-gradient(112deg,#f8f3e8 3%,#e0eae4 48%,#b4dcd8 72%,#c9b9df 100%)}
+.gallery{background:linear-gradient(to bottom,var(--paper) 0%,rgba(248,243,232,0) 19%,rgba(248,243,232,0) 78%,var(--paper) 100%),linear-gradient(128deg,#e1efed 0%,#d1e6e5 42%,#cfc4e5 100%)}
+.process{background:var(--paper)}
+.process-copy{background:linear-gradient(to bottom,var(--paper) 0%,#d8eaf0 19%,#d8eaf0 78%,var(--paper) 100%)}
+.process-image img{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 82%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 82%,transparent 100%)}
+footer{background:var(--paper)}
+@media(max-width:850px){.hero{background:linear-gradient(to bottom,var(--paper) 0%,rgba(248,243,232,0) 20%,rgba(248,243,232,0) 75%,var(--paper) 100%),linear-gradient(155deg,#f8f3e8 0%,#d2e9e5 65%,#cfc4e5 100%)}.process-image img{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 15%,#000 88%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 15%,#000 88%,transparent 100%)}}
