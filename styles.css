@@ -29,3 +29,9 @@ footer{background:var(--paper)}
 .hero-visual>img{display:block;width:min(100%,760px);height:auto;max-height:850px;object-fit:contain;filter:drop-shadow(0 26px 26px rgba(48,57,62,.13))}
 @media(max-width:850px){.hero-visual{height:auto;min-height:0;margin:0 auto 25px;width:min(100%,650px)}}
 @media(max-width:600px){.hero-visual{height:auto;min-height:0;margin:0 -12px 20px}.hero-visual>img{width:100%;max-height:none}}
+
+/* Rotate the source crop to the outer edge of the hero. */
+.hero-visual{margin-right:calc(-1 * clamp(22px,6vw,104px));justify-content:flex-end}
+.hero-visual>img{transform:rotate(180deg)}
+@media(max-width:850px){.hero-visual{width:auto;margin-right:calc(-1 * clamp(22px,6vw,104px));margin-left:0}}
+@media(max-width:600px){.hero-visual{margin-right:-22px;margin-left:0}}
