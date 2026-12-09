@@ -23,3 +23,9 @@
 .process-image img{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 82%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 82%,transparent 100%)}
 footer{background:var(--paper)}
 @media(max-width:850px){.hero{background:linear-gradient(to bottom,var(--paper) 0%,rgba(248,243,232,0) 20%,rgba(248,243,232,0) 75%,var(--paper) 100%),linear-gradient(155deg,#f8f3e8 0%,#d2e9e5 65%,#cfc4e5 100%)}.process-image img{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 15%,#000 88%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 15%,#000 88%,transparent 100%)}}
+
+/* The hero flower sits directly on the page, without a photographic panel. */
+.hero-visual{margin:20px -4% 0 0;min-height:0;overflow:visible;border:0;box-shadow:none;display:flex;align-items:center;justify-content:center}
+.hero-visual>img{display:block;width:min(100%,760px);height:auto;max-height:850px;object-fit:contain;filter:drop-shadow(0 26px 26px rgba(48,57,62,.13))}
+@media(max-width:850px){.hero-visual{height:auto;min-height:0;margin:0 auto 25px;width:min(100%,650px)}}
+@media(max-width:600px){.hero-visual{height:auto;min-height:0;margin:0 -12px 20px}.hero-visual>img{width:100%;max-height:none}}
