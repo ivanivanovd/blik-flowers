@@ -9,7 +9,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="preload" as="image" href="images/poppies.webp">
+  <link rel="preload" as="image" href="images/white-gerberas.webp">
+  <link rel="preload" as="image" href="images/lilac-lisianthus.webp">
+  <link rel="preload" as="image" href="images/pink-gerberas.webp">
+  <link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
   <div class="demo-strip">Демонстрационный проект · цветочная студия в Нальчике</div>
@@ -26,10 +30,10 @@
         <a class="pill primary" href="#contact">Собрать свой букет</a>
       </div>
       <div class="hero-visual flowerbed" role="img" aria-label="Разноцветные маки, белые герберы, сиреневые эустомы и розовые герберы растут рядом">
-        <img class="bed-poppies" src="images/poppies.webp" alt="" fetchpriority="high">
-        <img class="bed-white" src="images/white-gerberas.webp" alt="">
-        <img class="bed-lilac" src="images/lilac-lisianthus.webp" alt="">
-        <img class="bed-pink" src="images/pink-gerberas.webp" alt="">
+        <img class="bed-poppies" src="images/poppies.webp" alt="" fetchpriority="high" decoding="sync">
+        <img class="bed-white" src="images/white-gerberas.webp" alt="" fetchpriority="high" decoding="sync">
+        <img class="bed-lilac" src="images/lilac-lisianthus.webp" alt="" fetchpriority="high" decoding="sync">
+        <img class="bed-pink" src="images/pink-gerberas.webp" alt="" fetchpriority="high" decoding="sync">
       </div>
     </section>
 
