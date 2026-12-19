@@ -14,15 +14,3 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   }), { threshold: .12 });
   document.querySelectorAll('.statement-grid,.section-heading,.tile,.process-copy,.finale-intro,.bouquet-scene').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
 } else document.querySelector('.bouquet-scene').classList.add('visible');
-
-const hoverMotion = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
-const hero = document.querySelector('.hero');
-const garden = hero.querySelector('.flower-title');
-hero.addEventListener('pointermove', event => {
-  if (!hoverMotion.matches || event.pointerType !== 'mouse') return;
-  const bounds = hero.getBoundingClientRect();
-  const position = (event.clientX - bounds.left) / bounds.width - .5;
-  garden.style.setProperty('--lean', `${position * 6}deg`);
-});
-hero.addEventListener('pointerleave', () => garden.style.removeProperty('--lean'));
-hoverMotion.addEventListener('change', () => garden.style.removeProperty('--lean'));
