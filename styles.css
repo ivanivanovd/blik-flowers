@@ -62,25 +62,21 @@ footer{background:var(--paper)}
   .hero-copy .eyebrow { font-size: 10px; }
 }
 
-/* The four sprays settle before the satin ribbon appears over their stems. */
-.bouquet-assembly { width: min(100%, 490px); height: auto; margin: 20px auto 0; }
-.bouquet-assembly svg { display: block; width: 100%; height: auto; overflow: visible; }
-.stem-extensions { fill: none; stroke-width: 2.6; stroke-linecap: round; }
-.stem-shade-0 { stroke: #728634; }
-.stem-shade-1 { stroke: #596d29; }
-.stem-shade-2 { stroke: #92a358; stroke-width: 2; }
-.bouquet-ribbon { transform-box: fill-box; transform-origin: 50% 32%; }
+/* Keep the complete illustration in view, including the exposed stem ends. */
+.bouquet-assembly {
+  width: min(100%, 440px);
+  height: auto;
+  margin: clamp(16px, 4vw, 36px) auto 0;
+}
+.bouquet-assembly img { display: block; width: 100%; height: auto; }
+@media (max-width: 600px) {
+  .bouquet-assembly { width: min(100%, 355px); }
+}
 @media (prefers-reduced-motion: no-preference) {
-  .bouquet-assembly.reveal.visible .bouquet-spray {
-    animation: gather-flowers 1.15s var(--delay) cubic-bezier(.22,1,.36,1) backwards;
-  }
-  .bouquet-assembly.reveal.visible .bouquet-ribbon {
-    animation: settle-ribbon .48s 1.45s ease-out backwards;
+  .bouquet-assembly.reveal.visible img {
+    animation: bouquet-arrival .85s cubic-bezier(.22,1,.36,1) backwards;
   }
 }
-@keyframes gather-flowers {
-  from { transform: translateX(var(--scatter)); opacity: .45; }
-}
-@keyframes settle-ribbon {
-  from { opacity: 0; transform: scale(.8) rotate(-7deg); }
+@keyframes bouquet-arrival {
+  from { opacity: 0; transform: translateY(12px) scale(.97); }
 }
