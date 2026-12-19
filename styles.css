@@ -24,25 +24,113 @@
 footer{background:var(--paper)}
 @media(max-width:850px){.hero{background:linear-gradient(to bottom,var(--paper) 0%,rgba(248,243,232,0) 20%,rgba(248,243,232,0) 75%,var(--paper) 100%),linear-gradient(155deg,#f8f3e8 0%,#d2e9e5 65%,#cfc4e5 100%)}.process-image img{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 15%,#000 88%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 15%,#000 88%,transparent 100%)}}
 
-/* The hero flower sits directly on the page, without a photographic panel. */
-.hero-visual{margin:20px -4% 0 0;min-height:0;overflow:visible;border:0;box-shadow:none;display:flex;align-items:center;justify-content:center}
-.hero-visual>img{display:block;width:min(100%,760px);height:auto;max-height:850px;object-fit:contain;filter:drop-shadow(0 26px 26px rgba(48,57,62,.13))}
-@media(max-width:850px){.hero-visual{height:auto;min-height:0;margin:0 auto 25px;width:min(100%,650px)}}
-@media(max-width:600px){.hero-visual{height:auto;min-height:0;margin:0 -12px 20px}.hero-visual>img{width:100%;max-height:none}}
-
-/* Rotate the source crop to the outer edge of the hero. */
-.hero-visual{margin-right:calc(-1 * clamp(22px,6vw,104px));justify-content:flex-end}
-.hero-visual>img{transform:rotate(180deg)}
-@media(max-width:850px){.hero-visual{width:auto;margin-right:calc(-1 * clamp(22px,6vw,104px));margin-left:0}}
-@media(max-width:600px){.hero-visual{margin-right:-22px;margin-left:0}}
-
-/* A planted arrangement made from the original photographic flower cutouts. */
-.hero-visual.flowerbed{height:790px;min-height:0;margin-top:0;align-items:stretch;overflow:hidden;isolation:isolate}
-.flowerbed>img{position:absolute;bottom:0;width:auto;height:80%;max-height:none;object-fit:contain;filter:none;transform:none;pointer-events:none}
-.flowerbed .bed-poppies{height:82%;left:0;z-index:2}
-.flowerbed .bed-white{height:76%;left:22%;z-index:1}
-.flowerbed .bed-lilac{height:79%;left:46%;z-index:3}
-.flowerbed .bed-pink{height:81%;right:0;left:auto;z-index:4}
-@media(max-width:1500px){.flowerbed .bed-poppies{height:66%}.flowerbed .bed-white{height:62%;left:18%}.flowerbed .bed-lilac{height:65%;left:39%}.flowerbed .bed-pink{height:66%}}
-@media(max-width:850px){.hero-visual.flowerbed{height:600px;margin-top:0}.flowerbed .bed-poppies{height:68%}.flowerbed .bed-white{height:64%;left:18%}.flowerbed .bed-lilac{height:67%;left:39%}.flowerbed .bed-pink{height:68%}}
-@media(max-width:600px){.hero-visual.flowerbed{height:430px;margin-top:0}.flowerbed .bed-poppies{height:60%}.flowerbed .bed-white{height:57%;left:17%}.flowerbed .bed-lilac{height:59%;left:37%}.flowerbed .bed-pink{height:60%}}
+/* The photographed flowers sit directly on the pastel gradient. */
+.hero { isolation: isolate; align-items: center; }
+.hero-copy { min-width: 0; }
+.hero h1 { font-size: clamp(72px,8.5vw,142px); }
+.hero-accent { position: relative; isolation: isolate; }
+.hero-accent span { position: relative; z-index: 1; }
+.type-stem {
+  position: absolute;
+  width: 116%;
+  height: 138%;
+  left: -3%;
+  top: -17%;
+  overflow: visible;
+  pointer-events: none;
+}
+.type-stem-back { z-index: 0; }
+.type-stem-front { z-index: 2; }
+.type-stem path, .garden-stems path {
+  fill: none;
+  stroke: #52785f;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.bloom-garden {
+  width: 100%;
+  min-height: 0;
+  height: auto;
+  aspect-ratio: 0.91;
+  margin: 0;
+  overflow: visible;
+  border: 0;
+  box-shadow: none;
+  pointer-events: none;
+}
+.garden-stems { position: absolute; inset: 0; width: 100%; height: 100%; }
+.flower {
+  position: absolute;
+  bottom: 0;
+  width: auto;
+  max-width: 52%;
+  object-fit: contain;
+  object-position: center bottom;
+  transform-origin: 50% 95%;
+  --rest: rotate(var(--angle));
+}
+.bloom-garden .flower {
+  transform: var(--rest) rotate(var(--lean, 0deg));
+  transition: transform .6s ease-out;
+}
+.flower-poppies { left: 0; bottom: 9%; height: 82%; --angle: -8deg; --delay: .1s; z-index: 2; }
+.flower-white { left: 19%; bottom: 5%; height: 70%; --angle: 3deg; --delay: .29s; z-index: 1; }
+.flower-lilac { right: 15%; bottom: 14%; height: 83%; --angle: 8deg; --delay: .46s; z-index: 3; }
+.flower-pink { right: -3%; bottom: 1%; height: 72%; --angle: 12deg; --delay: .64s; z-index: 4; }
+.bouquet-assembly { width: min(760px, 100%); height: clamp(250px, 47vw, 455px); }
+.bouquet-assembly .flower {
+  left: 50%;
+  right: auto;
+  bottom: 7%;
+  height: var(--height);
+  max-width: 60%;
+  transform: var(--rest);
+  --rest: translateX(calc(-50% + var(--offset))) rotate(var(--angle));
+}
+.bouquet-assembly .flower-poppies { --offset: -9%; --angle: -24deg; --height: 82%; --scatter: -26vw; }
+.bouquet-assembly .flower-white { --offset: -9%; --angle: -9deg; --height: 90%; --scatter: -14vw; }
+.bouquet-assembly .flower-lilac { --offset: 4%; --angle: 12deg; --height: 90%; --scatter: 14vw; }
+.bouquet-assembly .flower-pink { --offset: 2%; --angle: 24deg; --height: 77%; --scatter: 26vw; }
+.bouquet-tie {
+  position: absolute;
+  z-index: 5;
+  width: clamp(65px, 12vw, 105px);
+  bottom: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  fill: none;
+  stroke: #a95982;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .type-stem path, .garden-stems path { animation: draw-stem 1.05s .12s backwards; }
+  .type-stem-front path { animation-delay: .57s; }
+  .bloom-garden .flower { animation: flower-rise 1.35s var(--delay) backwards; }
+  .bouquet-assembly.reveal.visible .flower { animation: gather-flowers 1.45s var(--delay) backwards; }
+  .bouquet-assembly.reveal.visible .bouquet-tie { animation: tie-bouquet .5s 1.62s backwards; }
+}
+@keyframes draw-stem { from { stroke-dashoffset: 1; } }
+@keyframes flower-rise {
+  0% { opacity: 0; clip-path: inset(100% 0 0); transform: var(--rest) scale(.86); }
+  25% { opacity: 1; }
+  80% { clip-path: inset(0); transform: var(--rest) scale(1.025); }
+  100% { clip-path: none; }
+}
+@keyframes gather-flowers {
+  from { transform: translateX(calc(-50% + clamp(-140px, var(--scatter), 140px))) rotate(0deg); }
+  to { transform: var(--rest); }
+}
+@keyframes tie-bouquet { from { opacity: 0; transform: translateX(-50%) scale(.6); } }
+@media (max-width: 850px) {
+  .bloom-garden { width: min(100%, 565px); height: auto; margin: -10px auto 28px; }
+  .hero h1 { font-size: clamp(68px, 12vw, 110px); }
+}
+@media (max-width: 600px) {
+  .hero h1 { font-size: clamp(55px, 15vw, 84px); }
+  .bloom-garden { margin-top: -6px; }
+  .type-stem-front { display: none; }
+}
