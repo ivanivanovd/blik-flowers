@@ -62,36 +62,25 @@ footer{background:var(--paper)}
   .hero-copy .eyebrow { font-size: 10px; }
 }
 
-/* Four matching flower groups converge into an airy hand-tied arrangement. */
-.flower {
-  position: absolute;
-  bottom: 0;
-  width: auto;
-  max-width: 52%;
-  object-fit: contain;
-  object-position: center bottom;
-  transform-origin: 50% 95%;
-  --rest: rotate(var(--angle));
-}
-.bouquet-assembly { width: min(760px, 100%); height: clamp(250px, 47vw, 455px); }
-.bouquet-assembly .flower {
-  left: 50%;
-  right: auto;
-  bottom: 7%;
-  height: var(--height);
-  mask-image: linear-gradient(to bottom, #000 96%, transparent);
-  max-width: 60%;
-  transform: var(--rest);
-  --rest: translateX(calc(-50% + var(--offset))) rotate(var(--angle));
-}
-.bouquet-assembly .flower-poppies { --delay: .1s; z-index: 2; --offset: -9%; --angle: -24deg; --height: 82%; --scatter: -26vw; }
-.bouquet-assembly .flower-white { --delay: .29s; z-index: 1; --offset: -9%; --angle: -9deg; --height: 90%; --scatter: -14vw; }
-.bouquet-assembly .flower-lilac { --delay: .46s; z-index: 3; --offset: 4%; --angle: 12deg; --height: 90%; --scatter: 14vw; }
-.bouquet-assembly .flower-pink { --delay: .64s; z-index: 4; --offset: 2%; --angle: 24deg; --height: 77%; --scatter: 26vw; }
+/* The four sprays settle before the satin ribbon appears over their stems. */
+.bouquet-assembly { width: min(100%, 490px); height: auto; margin: 20px auto 0; }
+.bouquet-assembly svg { display: block; width: 100%; height: auto; overflow: visible; }
+.stem-extensions { fill: none; stroke-width: 2.6; stroke-linecap: round; }
+.stem-shade-0 { stroke: #728634; }
+.stem-shade-1 { stroke: #596d29; }
+.stem-shade-2 { stroke: #92a358; stroke-width: 2; }
+.bouquet-ribbon { transform-box: fill-box; transform-origin: 50% 32%; }
 @media (prefers-reduced-motion: no-preference) {
-  .bouquet-assembly.reveal.visible .flower { animation: gather-flowers 1.45s var(--delay) backwards; }
+  .bouquet-assembly.reveal.visible .bouquet-spray {
+    animation: gather-flowers 1.15s var(--delay) cubic-bezier(.22,1,.36,1) backwards;
+  }
+  .bouquet-assembly.reveal.visible .bouquet-ribbon {
+    animation: settle-ribbon .48s 1.45s ease-out backwards;
+  }
 }
 @keyframes gather-flowers {
-  from { transform: translateX(calc(-50% + clamp(-140px, var(--scatter), 140px))) rotate(0deg); }
-  to { transform: var(--rest); }
+  from { transform: translateX(var(--scatter)); opacity: .45; }
+}
+@keyframes settle-ribbon {
+  from { opacity: 0; transform: scale(.8) rotate(-7deg); }
 }
