@@ -12,13 +12,5 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   const observer = new IntersectionObserver(entries => entries.forEach(entry => {
     if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
   }), { threshold: .12 });
-  document.querySelectorAll('.statement-grid,.section-heading,.tile,.process-copy,.finale-intro').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
-  const bouquet = document.querySelector('.bouquet-assembly');
-  const bouquetObserver = new IntersectionObserver(([entry], self) => {
-    if (entry.intersectionRatio < .45) return;
-    bouquet.classList.add('visible');
-    self.disconnect();
-  }, { threshold: .45 });
-  bouquet.classList.add('bouquet-armed');
-  bouquetObserver.observe(bouquet);
-}
+  document.querySelectorAll('.statement-grid,.section-heading,.tile,.process-copy,.finale-intro,.bouquet-scene').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
+} else document.querySelector('.bouquet-scene').classList.add('visible');
