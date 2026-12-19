@@ -58,6 +58,6 @@ footer{background:var(--paper)}
 }
 @media (max-width: 600px) {
   .hero-copy { padding-top: 34px; }
-  .flower-title { width: calc(100% + 30px); margin-left: -15px; }
+  .flower-title { width: 100%; }
   .hero-copy .eyebrow { font-size: 10px; }
 }
