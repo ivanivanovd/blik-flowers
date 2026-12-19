@@ -13,7 +13,7 @@
   <link rel="preload" as="image" href="images/white-gerberas.webp">
   <link rel="preload" as="image" href="images/lilac-lisianthus.webp">
   <link rel="preload" as="image" href="images/pink-gerberas.webp">
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="styles.css?v=17">
 </head>
 <body>
   <div class="demo-strip">Демонстрационный проект · цветочная студия в Нальчике</div>
@@ -131,8 +131,70 @@
 
     <section class="finale page" id="contact" aria-labelledby="final-title">
       <div class="finale-intro"><h2 id="final-title">А теперь<br><em>твой букет.</em></h2><p>Пусть цветы скажут то, для чего трудно найти слова.</p></div>
-      <div class="bouquet-scene bouquet-assembly">
-        <img src="images/blik-wrapped-bouquet.svg" width="660" height="778" alt="Маки, розовые и белые герберы и сиреневые эустомы в крафтовой бумаге с бордовой лентой" loading="lazy" decoding="async">
+      <div class="bouquet-scene bouquet-assembly" role="img" aria-label="Две группы маков, гербер и эустом объединяются в один букет в крафтовой бумаге с бордовой лентой">
+        <svg viewBox="-56 0 552 418" aria-hidden="true">
+          <defs>
+            <linearGradient id="stem-fade" x2="0" y2="1">
+              <stop offset=".93" stop-color="white"/>
+              <stop offset="1" stop-color="black"/>
+            </linearGradient>
+            <mask id="bouquet-stem-blend" maskContentUnits="objectBoundingBox">
+              <rect width="1" height="1" fill="url(#stem-fade)"/>
+            </mask>
+            <linearGradient id="kraft-left" x2=".85" y2="1">
+              <stop stop-color="#f7e8cf"/><stop offset=".48" stop-color="#dec297"/><stop offset="1" stop-color="#b88e5e"/>
+            </linearGradient>
+            <linearGradient id="kraft-right" x2=".25" y2="1">
+              <stop stop-color="#f4e4c9"/><stop offset=".63" stop-color="#e8cfac"/><stop offset="1" stop-color="#c4a076"/>
+            </linearGradient>
+            <linearGradient id="ribbon-burgundy" x2=".45" y2="1">
+              <stop stop-color="#ab4b57"/><stop offset=".55" stop-color="#7f303f"/><stop offset="1" stop-color="#58232f"/>
+            </linearGradient>
+          </defs>
+          <path class="bouquet-paper bouquet-paper-back" fill="#d6b890"
+            d="M90 209 Q124 220 157 202 Q214 230 279 206 Q324 226 366 207 Q319 310 223 342 Q135 323 90 209Z"/>
+          <g class="bouquet-side bouquet-side-left">
+          <g>
+            <g class="stem-extensions"><path class="stem-shade-0" d="M195 293 Q195 322 211.2 345 T209 402"/><path class="stem-shade-1" d="M201 294 Q201 322 217.5 345 T224 397"/><path class="stem-shade-2" d="M209 289 Q209 322 219.6 345 T229 404"/></g>
+            <image href="images/white-gerberas.webp" x="-91.67" y="-275" width="183.33" height="275"
+              transform="translate(199 305) rotate(-11)" mask="url(#bouquet-stem-blend)"/>
+          </g>
+          <g>
+            <g class="stem-extensions"><path class="stem-shade-0" d="M172 298 Q172 322 207.0 345 T199 400"/><path class="stem-shade-1" d="M184 298 Q184 322 212.5 345 T212 404"/><path class="stem-shade-2" d="M190 304 Q190 322 215.8 345 T220 408"/><path class="stem-shade-0" d="M200 302 Q200 322 217.1 345 T223 397"/><path class="stem-shade-1" d="M209 299 Q209 322 220.5 345 T231 400"/></g>
+            <image href="images/poppies.webp" x="-98.75" y="-259" width="197.50" height="259"
+              transform="translate(194 318) rotate(-24)" mask="url(#bouquet-stem-blend)"/>
+          </g>
+          </g>
+          <g class="bouquet-side bouquet-side-right">
+          <g>
+            <g class="stem-extensions"><path class="stem-shade-0" d="M204 293 Q204 322 211.2 345 T209 398"/><path class="stem-shade-1" d="M219 292 Q219 322 216.7 345 T222 407"/><path class="stem-shade-2" d="M233 286 Q233 322 220.9 345 T232 405"/><path class="stem-shade-0" d="M247 296 Q247 322 222.1 345 T235 394"/></g>
+            <image href="images/lilac-lisianthus.webp" x="-91.10" y="-275" width="182.20" height="275"
+              transform="translate(223 306) rotate(10)" mask="url(#bouquet-stem-blend)"/>
+          </g>
+          <g>
+            <g class="stem-extensions"><path class="stem-shade-0" d="M232 298 Q232 322 215.0 345 T218 403"/><path class="stem-shade-1" d="M239 304 Q239 322 218.4 345 T226 407"/><path class="stem-shade-2" d="M245 301 Q245 322 223.4 345 T238 400"/></g>
+            <image href="images/pink-gerberas.webp" x="-82.47" y="-247" width="164.93" height="247"
+              transform="translate(237 318) rotate(21)" mask="url(#bouquet-stem-blend)"/>
+          </g>
+          </g>
+          <g class="bouquet-paper bouquet-paper-left">
+            <path fill="url(#kraft-left)" d="M79 218 Q122 223 145 249 Q184 289 225 337 Q198 348 155 317 Q114 279 79 218Z"/>
+            <path fill="#fcf0da" opacity=".76" d="M79 218 Q110 226 147 269 Q179 312 218 338 Q171 322 137 287 Q103 251 79 218Z"/>
+            <path fill="#af845a" opacity=".24" d="M145 249 Q191 300 225 337 L214 335 Q180 301 145 249Z"/>
+          </g>
+          <g class="bouquet-paper bouquet-paper-right">
+            <path fill="url(#kraft-right)" d="M372 213 Q332 227 302 249 Q268 279 215 339 Q242 347 286 320 Q331 277 372 213Z"/>
+            <path fill="#fff1dc" opacity=".74" d="M372 213 Q344 251 303 285 Q265 320 221 340 Q255 318 287 285 Q329 238 372 213Z"/>
+            <path fill="#b38c61" opacity=".42" d="M355 241 Q317 297 284 322 Q246 346 216 339 Q258 326 289 302 Q323 279 355 241Z"/>
+          </g>
+          <g class="bouquet-ribbon" fill="url(#ribbon-burgundy)">
+            <path d="M205 335 Q218 339 234 334 L234 342 Q218 347 205 342Z"/>
+            <path d="M219 338 C201 335 206 351 178 360 L158 361 L165 374 Q201 365 212 350 L224 341Z"/>
+            <path d="M221 339 C238 342 239 349 250 355 L243 361 Q231 351 217 344Z"/>
+            <path d="M219 338 C209 327 197 328 198 335 Q198 342 218 341 C231 331 245 328 245 335 Q244 345 221 342Z"/>
+            <path d="M215 334 Q221 331 226 335 L225 343 Q219 347 214 341Z" stroke="#713341" stroke-width=".8"/>
+          </g>
+        </svg>
       </div>
       <div class="contact-actions"><button class="pill primary demo-link" data-platform="Telegram">Написать в Telegram</button><button class="pill outline demo-link" data-platform="Instagram">Мы в Instagram</button></div>
       <p class="demo-caption">Это демонстрационный сайт. Контакты и заказы показаны как пример.</p>
@@ -140,6 +202,6 @@
   </main>
   <footer><a class="wordmark" href="#home">блик</a><span>Авторские букеты · Нальчик</span><span>Демонстрационный проект</span><a href="#home">Наверх ↑</a></footer>
   <dialog id="demo-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Закрыть">×</button><span class="eyebrow">Демонстрационный проект</span><h2 id="dialog-title">Здесь может быть ваш Telegram</h2><p>На настоящем сайте эта кнопка откроет контакт студии для заказа букета.</p><button class="pill primary dialog-ok">Понятно</button></dialog>
-  <script src="script.js?v=14" defer></script>
+  <script src="script.js?v=17" defer></script>
 </body>
 </html>
