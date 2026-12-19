@@ -17,7 +17,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 
 const hoverMotion = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
 const hero = document.querySelector('.hero');
-const garden = hero.querySelector('.bloom-garden');
+const garden = hero.querySelector('.flower-title');
 hero.addEventListener('pointermove', event => {
   if (!hoverMotion.matches || event.pointerType !== 'mouse') return;
   const bounds = hero.getBoundingClientRect();
