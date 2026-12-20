@@ -13,7 +13,7 @@
   <link rel="preload" as="image" href="images/white-gerberas.webp">
   <link rel="preload" as="image" href="images/lilac-lisianthus.webp">
   <link rel="preload" as="image" href="images/pink-gerberas.webp">
-  <link rel="stylesheet" href="styles.css?v=19">
+  <link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body>
   <div class="demo-strip">Демонстрационный проект · цветочная студия в Нальчике</div>
@@ -38,7 +38,7 @@
             <path id="vine-right" class="sprig-stem" style="--delay:0.580s" pathLength="1" d="M404 206 C408 190 440 197 458 182 C477 166 479 153 462 149 C446 145 433 154 427 141 C418 122 453 123 474 110 C489 100 498 86 497 75"/>
             <clipPath id="turn-right"><ellipse cx="456" cy="182" rx="37" ry="24"/></clipPath>
             <path id="vine-outer" class="sprig-stem" style="--delay:0.725s" pathLength="1" d="M474 208 C494 224 518 219 526 197 C533 177 528 160 548 155"/>
-            <path id="vine-lower" class="sprig-stem" style="--delay:0.870s" pathLength="1" d="M298 198 C312 207 340 201 353 216 C366 231 347 250 330 242"/>
+            <path id="vine-lower" class="sprig-stem" style="--delay:0.870s" pathLength="1" d="M298 198 C312 207 340 201 353 216 C366 231 349 247 329 242"/>
             <clipPath id="turn-lower"><ellipse cx="317" cy="202" rx="22" ry="10"/></clipPath>
               <clipPath id="petal-scarlet"><path d="M79 10 Q91 3 105 4 L121 11 L121 25 Q118 33 110 38 L96 38 Q84 34 80 27Z"/></clipPath>
               <clipPath id="petal-white"><path d="M57 19 Q62 6 79 5 Q96 4 104 17 Q109 31 100 43 Q91 52 76 49 Q63 48 57 39Z"/></clipPath>
@@ -103,14 +103,15 @@
             </g>
             <g style="--delay:0.870s">
               <path class="sprig-leaf" d="M355 224 Q374 212 389 220 Q377 232 355 224"/>
-              <svg class="sprig-head" x="287" y="218" width="54" height="45" viewBox="105 62 42 35">
-                <image href="images/poppies.webp" width="150" height="190" preserveAspectRatio="none" clip-path="url(#petal-variegated)"/>
-              </svg>
+              <g transform="rotate(-115 314 240)">
+                <svg class="sprig-head" x="287" y="218" width="54" height="45" viewBox="105 62 42 35">
+                  <image href="images/poppies.webp" width="150" height="190" preserveAspectRatio="none" clip-path="url(#petal-variegated)"/>
+                </svg>
+              </g>
             </g>
           </svg>
         </div>
         <p>Цветы, которые говорят за вас.</p>
-        <a class="pill primary" href="#contact">Собрать свой букет</a>
       </div>
     </section>
 
@@ -145,6 +146,6 @@
   </main>
   <footer><a class="wordmark" href="#home">блик</a><span>Авторские букеты · Нальчик</span><span>Демонстрационный проект</span><a href="#home">Наверх ↑</a></footer>
   <dialog id="demo-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Закрыть">×</button><span class="eyebrow">Демонстрационный проект</span><h2 id="dialog-title">Здесь может быть ваш Telegram</h2><p>На настоящем сайте эта кнопка откроет контакт студии для заказа букета.</p><button class="pill primary dialog-ok">Понятно</button></dialog>
-  <script src="script.js?v=18" defer></script>
+  <script src="script.js?v=20" defer></script>
 </body>
 </html>
