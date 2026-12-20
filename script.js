@@ -14,3 +14,14 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   }), { threshold: .12 });
   document.querySelectorAll('.statement-grid,.section-heading,.tile,.process-copy,.finale-intro,.bouquet-scene').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
 } else document.querySelector('.bouquet-scene').classList.add('visible');
+
+if ('IntersectionObserver' in window) {
+  const garden = document.querySelector('.title-garden');
+  const gardenObserver = new IntersectionObserver(([entry]) => {
+    if (entry.intersectionRatio >= .2) garden.classList.add('garden-growing');
+    if (!entry.isIntersecting) garden.classList.remove('garden-growing');
+  }, { threshold: [0, .2] });
+
+  garden.classList.add('garden-replay');
+  gardenObserver.observe(garden);
+}
