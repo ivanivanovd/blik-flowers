@@ -45,23 +45,31 @@ footer{background:var(--paper)}
   stroke: #516d43;
   stroke-width: 4.7;
   stroke-linecap: round;
-  stroke-dasharray: 1 1;
+  stroke-dasharray: 1 2;
   stroke-dashoffset: 0;
 }
 .sprig-leaf { fill: #789066; }
 .sprig-head, .sprig-leaf { transform-box: fill-box; transform-origin: center bottom; }
 @media (prefers-reduced-motion: no-preference) {
-  .garden-replay:not(.garden-growing) .sprig-stem { stroke-dashoffset: 1; }
+  .garden-replay:not(.garden-growing) .sprig-stem { stroke-dashoffset: 1.01; opacity: 0; }
   .garden-replay:not(.garden-growing) :is(.garden-letter, .sprig-leaf, .sprig-head) { opacity: 0; }
   .garden-growing .garden-letter {
     animation: type-letter .001s var(--letter-delay) step-end backwards;
   }
   .garden-growing .sprig-stem { animation: draw-stem 1s var(--delay) linear backwards; }
   .garden-growing .sprig-leaf { animation: open-flower .35s calc(var(--delay) + var(--leaf-at)) backwards; }
-  .garden-growing .sprig-head { animation: open-flower .52s calc(var(--delay) + 1s) backwards; }
+  .garden-growing .sprig-head { animation: bloom-photo .42s calc(var(--delay) + 1s) backwards; }
 }
 @keyframes type-letter { from { opacity: 0; } }
-@keyframes draw-stem { from { stroke-dashoffset: 1; } }
+@keyframes draw-stem {
+  from { stroke-dashoffset: 1.01; opacity: 0; }
+  8% { opacity: 1; }
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
+@keyframes bloom-photo {
+  from { opacity: 0; transform: scale(.85); }
+  to { opacity: 1; transform: scale(1); }
+}
 @keyframes open-flower {
   from { opacity: 0; transform: scale(.28) rotate(-10deg); }
   76% { opacity: 1; transform: scale(1.07); }
