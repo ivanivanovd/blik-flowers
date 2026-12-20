@@ -13,20 +13,19 @@
   <link rel="preload" as="image" href="images/white-gerberas.webp">
   <link rel="preload" as="image" href="images/lilac-lisianthus.webp">
   <link rel="preload" as="image" href="images/pink-gerberas.webp">
-  <link rel="stylesheet" href="styles.css?v=22">
+  <link rel="stylesheet" href="styles.css?v=23">
 </head>
 <body>
   <div class="demo-strip">Демонстрационный проект · цветочная студия в Нальчике</div>
   <header class="topbar">
     <a class="wordmark" href="#home" aria-label="Блик — на главную">блик</a>
-    <nav aria-label="Навигация"><a href="#bouquets">Букеты</a><a href="#approach">О нас</a><a href="#delivery">Доставка</a></nav>
+    <nav aria-label="Навигация"><a href="#bouquets">Букеты</a><a href="#approach">О нас</a><a href="#delivery">Как заказать</a></nav>
   </header>
   <main>
     <section class="hero page" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <div class="eyebrow">Авторская флористика · Нальчик</div>
         <div class="flower-title">
-          <h1 id="hero-title" class="visually-hidden">Блик</h1>
+          <h1 id="hero-title" class="visually-hidden">Блик: авторские букеты на заказ в Нальчике</h1>
           <svg class="title-garden" viewBox="0 0 600 280" aria-hidden="true">
             <defs>
 
@@ -112,6 +111,8 @@
           </svg>
         </div>
         <p>Цветы, которые говорят за вас.</p>
+        <p class="hero-service">Авторские букеты на заказ в Нальчике</p>
+        <a class="pill primary hero-cta" href="#bouquets">Посмотреть букеты</a>
       </div>
     </section>
 
@@ -123,29 +124,47 @@
     </section>
 
     <section class="gallery page" id="bouquets" aria-labelledby="gallery-title">
-      <div class="section-heading"><div><h2 id="gallery-title">Каждый букет —<br><em>свой жест.</em></h2></div><p>Это примеры настроения и сочетаний. Твой букет мы придумаем вместе.</p></div>
+      <div class="section-heading"><div><h2 id="gallery-title">Каждый букет —<br><em>свой жест.</em></h2></div><p>Это примеры работ, не витрина наличия. Выбери настроение, а состав букета можно обсудить отдельно.</p></div>
       <div class="gallery-grid">
-        <figure class="tile tile-a"><img src="images/IMG_4691.jpeg" alt="Букет с оранжевыми георгинами и голубыми цветами" loading="lazy"><figcaption>Смелое сочетание <span>01</span></figcaption></figure>
-        <figure class="tile tile-b"><img src="images/IMG_4693.jpeg" alt="Воздушный букет в розовых и зелёных оттенках" loading="lazy"><figcaption>Тихая нежность <span>02</span></figcaption></figure>
-        <figure class="tile tile-c"><img src="images/IMG_4694.jpeg" alt="Композиция с розовой гортензией, белыми пионами и каллами" loading="lazy"><figcaption>Красота в деталях <span>03</span></figcaption></figure>
+        <figure class="tile tile-a"><img src="images/IMG_4691.jpeg" alt="Букет с оранжевыми георгинами и голубыми цветами" loading="lazy"><figcaption><strong>Смелое сочетание</strong><p>Контраст оранжевого и голубого, когда хочется яркого подарка.</p><a class="card-cta text-link" href="#contact" data-bouquet="1" aria-label="Хочу похожий: Смелое сочетание">Хочу похожий</a></figcaption></figure>
+        <figure class="tile tile-b"><img src="images/IMG_4693.jpeg" alt="Воздушный букет в розовых и зелёных оттенках" loading="lazy"><figcaption><strong>Тихая нежность</strong><p>Воздушный букет в мягких розовых и зелёных оттенках.</p><a class="card-cta text-link" href="#contact" data-bouquet="2" aria-label="Хочу похожий: Тихая нежность">Хочу похожий</a></figcaption></figure>
+        <figure class="tile tile-c"><img src="images/IMG_4694.jpeg" alt="Композиция с розовой гортензией, белыми пионами и каллами" loading="lazy"><figcaption><strong>Красота в деталях</strong><p>Светлая композиция для торжественного повода.</p><a class="card-cta text-link" href="#contact" data-bouquet="3" aria-label="Хочу похожий: Красота в деталях">Хочу похожий</a></figcaption></figure>
       </div>
-      <div class="gallery-footer"><a class="text-link" href="#contact">Хочу свой букет</a></div>
+      <div class="gallery-footer"><a class="text-link gallery-custom" href="#contact" data-bouquet="">Хочу свой букет</a></div>
     </section>
 
     <section class="process page" id="delivery" aria-labelledby="process-title">
       <div class="process-image"><img src="images/IMG_4698.jpeg" alt="Цветы и инструменты флориста на светлом столе" loading="lazy"><span class="glass-tag">сначала идея,<br>потом цветы</span></div>
-      <div class="process-copy"><div class="eyebrow">Легко начать</div><h2 id="process-title">От мысли<br>до <em>букета.</em></h2><ol><li><strong>Расскажи о человеке</strong><span>Повод, любимые цвета или просто настроение — достаточно пары слов.</span></li><li><strong>Согласуем идею</strong><span>Подберём направление букета и детали перед сборкой.</span></li><li><strong>Доставим по Нальчику</strong><span>Условия и время доставки обсудим при оформлении заказа.</span></li></ol></div>
+      <div class="process-copy"><h2 id="process-title">Как заказать<br><em>и получить</em></h2><ol><li><strong>Расскажи о человеке</strong><span>Повод, любимые цвета или просто настроение — достаточно пары слов.</span></li><li><strong>Согласуем бюджет и состав</strong><span>Уточним оттенки, доступные цветы и стоимость перед сборкой.</span></li><li><strong>Договоримся о получении</strong><span>Для реального заказа флорист подтвердит способ получения, время и стоимость доставки.</span></li></ol></div>
     </section>
 
     <section class="finale page" id="contact" aria-labelledby="final-title">
       <div class="finale-intro"><h2 id="final-title">А теперь<br><em>твой букет.</em></h2><p>Пусть цветы скажут то, для чего трудно найти слова.</p></div>
       <div class="bouquet-scene" aria-hidden="true"><img class="final-bouquet" src="images/IMG_4691.jpeg" alt=""></div>
-      <div class="contact-actions"><button class="pill primary demo-link" data-platform="Telegram">Написать в Telegram</button><button class="pill outline demo-link" data-platform="Instagram">Мы в Instagram</button></div>
-      <p class="demo-caption">Это демонстрационный сайт. Контакты и заказы показаны как пример.</p>
+      <div class="demo-order">
+        <h3 id="order-title" tabindex="-1">Попробовать демо-заявку</h3>
+        <p id="demo-notice">Это пример заказа. Данные не отправляются и не сохраняются после закрытия страницы.</p>
+        <noscript><p>Для просмотра черновика включи JavaScript. Галерея и условия доступны без него.</p></noscript>
+        <form id="order-demo" aria-labelledby="order-title" aria-describedby="demo-notice" hidden>
+          <div class="demo-fields">
+            <label class="wide">Букет
+              <select id="bouquet-choice"><option value="">Свой вариант</option><option value="1">Смелое сочетание</option><option value="2">Тихая нежность</option><option value="3">Красота в деталях</option></select>
+            </label>
+            <label>Дата <input id="order-date" type="date" required></label>
+            <label>Бюджет, ₽ <input id="order-budget" type="number" inputmode="numeric" min="1" step="1" placeholder="Например, 3500"></label>
+            <label class="wide">Пожелания <textarea id="order-notes" maxlength="400" rows="3" placeholder="Например, нежные оттенки ко дню рождения"></textarea></label>
+          </div>
+          <button type="submit" class="pill primary">Посмотреть черновик</button>
+        </form>
+        <section id="draft" class="order-draft" aria-labelledby="draft-title" hidden>
+          <h4 id="draft-title" tabindex="-1">Демо: ничего не отправлено</h4>
+          <dl><dt>Букет</dt><dd id="draft-bouquet"></dd><dt>Дата</dt><dd id="draft-date"></dd><dt>Бюджет</dt><dd id="draft-budget"></dd><dt>Пожелания</dt><dd id="draft-notes"></dd></dl>
+          <button type="button" class="pill outline" id="edit-draft">Изменить черновик</button>
+        </section>
+      </div>
     </section>
   </main>
   <footer><a class="wordmark" href="#home">блик</a><span>Авторские букеты · Нальчик</span><span>Демонстрационный проект</span><a href="#home">Наверх ↑</a></footer>
-  <dialog id="demo-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Закрыть">×</button><span class="eyebrow">Демонстрационный проект</span><h2 id="dialog-title">Здесь может быть ваш Telegram</h2><p>На настоящем сайте эта кнопка откроет контакт студии для заказа букета.</p><button class="pill primary dialog-ok">Понятно</button></dialog>
-  <script src="script.js?v=20" defer></script>
+  <script src="script.js?v=23" defer></script>
 </body>
 </html>

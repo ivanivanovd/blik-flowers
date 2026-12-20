@@ -79,3 +79,33 @@ footer{background:var(--paper)}
   .flower-title { width: 100%; }
   .hero-copy .eyebrow { font-size: 10px; }
 }
+
+/* Customer journey: keep the original garden and palette. */
+html { scroll-padding-top: 85px; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #253b63; outline-offset: 4px; }
+.hero-copy > .hero-service { font-size: clamp(14px, 1.5vw, 18px); font-weight: 600; margin: 8px auto 0; }
+.hero-cta { margin-top: 18px; text-decoration: none; }
+.gallery .tile figcaption { display: block; padding: 15px 3px 12px; }
+.gallery .tile figcaption strong { font-size: 16px; }
+.gallery .tile figcaption p { font-size: 14px; margin: 8px 0 4px; color: var(--ink); }
+.card-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0; text-underline-offset: .3em; border-bottom: 0; text-decoration: underline; }
+.gallery-footer .text-link { display: inline-flex; min-height: 44px; align-items: center; }
+.demo-order { position: relative; width: min(100%, 600px); margin: 36px auto 0; padding: clamp(18px, 4vw, 32px); background: #fffaf3; color: var(--ink); border: 1px solid #aeb8bf; text-align: left; }
+.demo-order h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(28px, 5vw, 44px); margin: 0 0 8px; line-height: 1.05; }
+.demo-order p { font-size: 15px; margin: 0 0 22px; }
+.demo-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px; }
+.demo-fields .wide { grid-column: 1 / -1; }
+.demo-fields label { display: grid; gap: 6px; min-width: 0; font-size: 14px; font-weight: 700; }
+.demo-fields :is(input, select, textarea) { box-sizing: border-box; display: block; min-width: 0; width: 100%; min-height: 46px; border: 1px solid #76849a; border-radius: 6px; background: #fffdf8; color: var(--ink); padding: 10px 12px; font: 400 16px/1.35 'DM Sans', sans-serif; }
+.demo-fields textarea { resize: vertical; }
+.demo-fields ::placeholder { color: #5e6272; }
+.order-draft { margin-top: 24px; padding: clamp(12px, 3vw, 20px); border: 1px solid #76849a; background: #e8f1ec; }
+.order-draft h4 { font-size: 18px; margin: 0 0 12px; }
+.order-draft dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 7px 14px; margin-bottom: 16px; }
+.order-draft dt { font-weight: 700; }
+.order-draft dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 425px) {
+  .demo-fields, .order-draft dl { grid-template-columns: minmax(0, 1fr); }
+  .process-copy h2 { font-size: clamp(41px, 12vw, 54px); overflow-wrap: anywhere; }
+}
