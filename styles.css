@@ -109,3 +109,8 @@ html { scroll-padding-top: 85px; }
   .demo-fields, .order-draft dl { grid-template-columns: minmax(0, 1fr); }
   .process-copy h2 { font-size: clamp(41px, 12vw, 54px); overflow-wrap: anywhere; }
 }
+
+/* Header navigation stands on its own when the hero carries the wordmark. */
+.topbar { display: flex; justify-content: center; }
+.topbar nav { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; column-gap: clamp(14px, 4vw, 48px); row-gap: 0; }
+.topbar nav a { display: inline-flex; min-height: 44px; align-items: center; white-space: nowrap; }
