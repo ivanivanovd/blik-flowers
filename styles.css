@@ -27,7 +27,7 @@ footer{background:var(--paper)}
 /* Back and front passes share each vine path, including its draw timing. */
 .hero { display: block; min-height: 0; text-align: center; }
 .hero-copy { padding: clamp(34px,6vw,76px) 0 clamp(48px,7vw,95px); }
-.hero-copy > p { margin: 0 auto 20px; font-size: clamp(17px,2.1vw,24px); }
+.hero-copy > p { margin: 0 auto; font-size: clamp(17px,2.1vw,24px); }
 .flower-title { width: min(100%, 820px); margin: 8px auto 12px; }
 .visually-hidden {
   position: absolute;
@@ -47,9 +47,11 @@ footer{background:var(--paper)}
 .sprig-leaf { fill: #789066; }
 .sprig-head, .sprig-leaf { transform-box: fill-box; transform-origin: center bottom; }
 @media (prefers-reduced-motion: no-preference) {
-  .sprig-stem { animation: draw-stem 1s var(--delay) ease-out backwards; }
-  .sprig-leaf { animation: open-flower .48s calc(var(--delay) + .64s) backwards; }
-  .sprig-head { animation: open-flower .57s calc(var(--delay) + .87s) backwards; }
+  .garden-replay:not(.garden-growing) .sprig-stem { stroke-dashoffset: 1; }
+  .garden-replay:not(.garden-growing) :is(.sprig-leaf, .sprig-head) { opacity: 0; }
+  .garden-growing .sprig-stem { animation: draw-stem 1s var(--delay) ease-out backwards; }
+  .garden-growing .sprig-leaf { animation: open-flower .48s calc(var(--delay) + .64s) backwards; }
+  .garden-growing .sprig-head { animation: open-flower .57s calc(var(--delay) + 1s) backwards; }
 }
 @keyframes draw-stem { from { stroke-dashoffset: 1; } }
 @keyframes open-flower {
